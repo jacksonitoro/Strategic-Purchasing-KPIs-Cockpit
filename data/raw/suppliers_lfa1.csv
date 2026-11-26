@@ -1,0 +1,36 @@
+Supplier_ID,Supplier_Name,Category,Spend_Type,Country,Payment_Terms,Contract_Status,Risk_Score
+SUP-1001,MRO_Partner_01 GmbH,MRO & Facility Services,Indirect,Germany,2% 10 Net 30,Approved,75
+SUP-1002,Raw_Global_02,Raw Materials - Metals,Direct,Czech Republic,Net 30,Preferred,89
+SUP-1003,Raw_Global_03,Raw Materials - Metals,Direct,USA,Net 45,Approved,36
+SUP-1004,MRO_Partner_04 GmbH,MRO & Facility Services,Indirect,Germany,Net 60,Spot,16
+SUP-1005,Precision_Partner_05 GmbH,Precision Machining,Direct,Germany,Net 30,Preferred,36
+SUP-1006,Electronic_Partner_06 GmbH,Electronic Components,Direct,Germany,Net 30,Approved,56
+SUP-1007,Electronic_Partner_07 GmbH,Electronic Components,Direct,Germany,2% 10 Net 30,Preferred,76
+SUP-1008,Electronic_Global_08,Electronic Components,Direct,Italy,Net 30,Approved,78
+SUP-1009,MRO_Global_09,MRO & Facility Services,Indirect,Poland,Net 60,Approved,87
+SUP-1010,Raw_Partner_10 GmbH,Raw Materials - Metals,Direct,Germany,2% 10 Net 30,Spot,23
+SUP-1011,MRO_Partner_11 GmbH,MRO & Facility Services,Indirect,Germany,Net 30,Preferred,74
+SUP-1012,MRO_Partner_12 GmbH,MRO & Facility Services,Indirect,Germany,Net 45,Preferred,50
+SUP-1013,IT_Partner_13 GmbH,IT Hardware & Software,Indirect,Germany,Net 60,Preferred,68
+SUP-1014,Raw_Global_14,Raw Materials - Metals,Direct,Poland,Net 30,Spot,58
+SUP-1015,IT_Global_15,IT Hardware & Software,Indirect,China,Net 60,Approved,62
+SUP-1016,Packaging_Partner_16 GmbH,Packaging & Logistics,Direct,Germany,Net 45,Approved,76
+SUP-1017,Raw_Partner_17 GmbH,Raw Materials - Metals,Direct,Germany,Net 30,Preferred,67
+SUP-1018,Raw_Global_18,Raw Materials - Metals,Direct,Czech Republic,2% 10 Net 30,Approved,55
+SUP-1019,Raw_Partner_19 GmbH,Raw Materials - Metals,Direct,Germany,Net 30,Preferred,23
+SUP-1020,Electronic_Global_20,Electronic Components,Direct,Italy,Net 30,Preferred,25
+SUP-1021,Electronic_Partner_21 GmbH,Electronic Components,Direct,Germany,Net 60,Approved,19
+SUP-1022,IT_Global_22,IT Hardware & Software,Indirect,USA,Net 45,Spot,87
+SUP-1023,IT_Global_23,IT Hardware & Software,Indirect,Czech Republic,Net 30,Preferred,37
+SUP-1024,Raw_Global_24,Raw Materials - Metals,Direct,Czech Republic,Net 45,Approved,49
+SUP-1025,IT_Global_25,IT Hardware & Software,Indirect,Poland,Net 30,Approved,15
+SUP-1026,Electronic_Global_26,Electronic Components,Direct,Netherlands,Net 30,Preferred,41
+SUP-1027,MRO_Global_27,MRO & Facility Services,Indirect,Poland,Net 30,Preferred,91
+SUP-1028,MRO_Partner_28 GmbH,MRO & Facility Services,Indirect,Germany,Net 60,Approved,18
+SUP-1029,MRO_Global_29,MRO & Facility Services,Indirect,USA,Net 30,Preferred,57
+SUP-1030,IT_Partner_30 GmbH,IT Hardware & Software,Indirect,Germany,2% 10 Net 30,Approved,42
+SUP-1031,Packaging_Global_31,Packaging & Logistics,Direct,USA,Net 60,Approved,20
+SUP-1032,Electronic_Global_32,Electronic Components,Direct,Poland,Net 30,Preferred,76
+SUP-1033,Packaging_Global_33,Packaging & Logistics,Direct,Poland,Net 60,Spot,76
+SUP-1034,IT_Partner_34 GmbH,IT Hardware & Software,Indirect,Germany,Net 30,Preferred,91
+SUP-1035,Precision_Global_35,Precision Machining,Direct,USA,Net 30,Approved,23

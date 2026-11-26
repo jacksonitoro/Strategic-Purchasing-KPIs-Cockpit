@@ -1,0 +1,121 @@
+Material_ID,Material_Desc,Category,Spend_Type,Standard_Unit_Cost_EUR,Lead_Time_Days
+MAT-5001,Professional_Item_001,Professional Services,Indirect,2681.73,21
+MAT-5002,Professional_Item_002,Professional Services,Indirect,1712.36,14
+MAT-5003,Raw Material_Item_003,Raw Materials - Metals,Direct,54.55,14
+MAT-5004,Professional_Item_004,Professional Services,Indirect,3011.46,14
+MAT-5005,Professional_Item_005,Professional Services,Indirect,792.02,14
+MAT-5006,Electronic C_Item_006,Electronic Components,Direct,46.32,21
+MAT-5007,MRO & Facili_Item_007,MRO & Facility Services,Indirect,287.79,7
+MAT-5008,Packaging &_Item_008,Packaging & Logistics,Direct,34.92,14
+MAT-5009,Precision Ma_Item_009,Precision Machining,Direct,635.85,14
+MAT-5010,Precision Ma_Item_010,Precision Machining,Direct,65.0,14
+MAT-5011,Electronic C_Item_011,Electronic Components,Direct,115.1,21
+MAT-5012,Electronic C_Item_012,Electronic Components,Direct,96.74,14
+MAT-5013,Professional_Item_013,Professional Services,Indirect,2988.02,21
+MAT-5014,Precision Ma_Item_014,Precision Machining,Direct,93.92,14
+MAT-5015,Raw Material_Item_015,Raw Materials - Metals,Direct,71.91,30
+MAT-5016,Raw Material_Item_016,Raw Materials - Metals,Direct,125.52,45
+MAT-5017,Packaging &_Item_017,Packaging & Logistics,Direct,14.44,30
+MAT-5018,Raw Material_Item_018,Raw Materials - Metals,Direct,202.61,7
+MAT-5019,Precision Ma_Item_019,Precision Machining,Direct,352.46,21
+MAT-5020,Professional_Item_020,Professional Services,Indirect,4362.61,14
+MAT-5021,Precision Ma_Item_021,Precision Machining,Direct,178.25,21
+MAT-5022,IT Hardware_Item_022,IT Hardware & Software,Indirect,1965.66,14
+MAT-5023,Precision Ma_Item_023,Precision Machining,Direct,103.19,30
+MAT-5024,Professional_Item_024,Professional Services,Indirect,2289.07,14
+MAT-5025,Raw Material_Item_025,Raw Materials - Metals,Direct,211.86,21
+MAT-5026,MRO & Facili_Item_026,MRO & Facility Services,Indirect,296.73,14
+MAT-5027,Packaging &_Item_027,Packaging & Logistics,Direct,19.32,21
+MAT-5028,IT Hardware_Item_028,IT Hardware & Software,Indirect,641.09,7
+MAT-5029,Raw Material_Item_029,Raw Materials - Metals,Direct,245.81,14
+MAT-5030,Packaging &_Item_030,Packaging & Logistics,Direct,9.72,45
+MAT-5031,Raw Material_Item_031,Raw Materials - Metals,Direct,241.87,21
+MAT-5032,IT Hardware_Item_032,IT Hardware & Software,Indirect,2132.41,7
+MAT-5033,Precision Ma_Item_033,Precision Machining,Direct,213.72,21
+MAT-5034,Professional_Item_034,Professional Services,Indirect,4309.98,30
+MAT-5035,MRO & Facili_Item_035,MRO & Facility Services,Indirect,167.76,30
+MAT-5036,IT Hardware_Item_036,IT Hardware & Software,Indirect,2060.12,30
+MAT-5037,Professional_Item_037,Professional Services,Indirect,4034.03,21
+MAT-5038,Precision Ma_Item_038,Precision Machining,Direct,396.32,14
+MAT-5039,IT Hardware_Item_039,IT Hardware & Software,Indirect,2263.5,45
+MAT-5040,Electronic C_Item_040,Electronic Components,Direct,52.9,14
+MAT-5041,MRO & Facili_Item_041,MRO & Facility Services,Indirect,199.39,14
+MAT-5042,Raw Material_Item_042,Raw Materials - Metals,Direct,248.7,7
+MAT-5043,Raw Material_Item_043,Raw Materials - Metals,Direct,19.25,14
+MAT-5044,MRO & Facili_Item_044,MRO & Facility Services,Indirect,79.74,14
+MAT-5045,Electronic C_Item_045,Electronic Components,Direct,134.59,21
+MAT-5046,Professional_Item_046,Professional Services,Indirect,1886.27,14
+MAT-5047,Precision Ma_Item_047,Precision Machining,Direct,352.83,21
+MAT-5048,Raw Material_Item_048,Raw Materials - Metals,Direct,73.86,21
+MAT-5049,Professional_Item_049,Professional Services,Indirect,4905.02,14
+MAT-5050,Electronic C_Item_050,Electronic Components,Direct,163.33,14
+MAT-5051,Professional_Item_051,Professional Services,Indirect,2075.35,21
+MAT-5052,Raw Material_Item_052,Raw Materials - Metals,Direct,172.2,30
+MAT-5053,Packaging &_Item_053,Packaging & Logistics,Direct,8.67,14
+MAT-5054,Precision Ma_Item_054,Precision Machining,Direct,391.06,21
+MAT-5055,Packaging &_Item_055,Packaging & Logistics,Direct,2.29,45
+MAT-5056,MRO & Facili_Item_056,MRO & Facility Services,Indirect,193.28,14
+MAT-5057,Professional_Item_057,Professional Services,Indirect,4475.72,21
+MAT-5058,Precision Ma_Item_058,Precision Machining,Direct,621.61,14
+MAT-5059,Electronic C_Item_059,Electronic Components,Direct,100.62,21
+MAT-5060,Precision Ma_Item_060,Precision Machining,Direct,638.1,7
+MAT-5061,Precision Ma_Item_061,Precision Machining,Direct,229.95,7
+MAT-5062,Electronic C_Item_062,Electronic Components,Direct,50.15,14
+MAT-5063,MRO & Facili_Item_063,MRO & Facility Services,Indirect,155.35,14
+MAT-5064,Precision Ma_Item_064,Precision Machining,Direct,555.75,30
+MAT-5065,MRO & Facili_Item_065,MRO & Facility Services,Indirect,37.46,14
+MAT-5066,MRO & Facili_Item_066,MRO & Facility Services,Indirect,271.75,14
+MAT-5067,MRO & Facili_Item_067,MRO & Facility Services,Indirect,109.12,14
+MAT-5068,Raw Material_Item_068,Raw Materials - Metals,Direct,90.8,30
+MAT-5069,IT Hardware_Item_069,IT Hardware & Software,Indirect,431.5,21
+MAT-5070,MRO & Facili_Item_070,MRO & Facility Services,Indirect,225.6,14
+MAT-5071,Electronic C_Item_071,Electronic Components,Direct,77.01,14
+MAT-5072,IT Hardware_Item_072,IT Hardware & Software,Indirect,1514.25,7
+MAT-5073,MRO & Facili_Item_073,MRO & Facility Services,Indirect,12.02,21
+MAT-5074,Electronic C_Item_074,Electronic Components,Direct,36.98,7
+MAT-5075,Electronic C_Item_075,Electronic Components,Direct,72.93,7
+MAT-5076,Packaging &_Item_076,Packaging & Logistics,Direct,31.12,7
+MAT-5077,Packaging &_Item_077,Packaging & Logistics,Direct,20.6,14
+MAT-5078,Precision Ma_Item_078,Precision Machining,Direct,451.58,14
+MAT-5079,MRO & Facili_Item_079,MRO & Facility Services,Indirect,70.47,45
+MAT-5080,MRO & Facili_Item_080,MRO & Facility Services,Indirect,337.18,30
+MAT-5081,IT Hardware_Item_081,IT Hardware & Software,Indirect,690.57,7
+MAT-5082,Electronic C_Item_082,Electronic Components,Direct,56.33,14
+MAT-5083,MRO & Facili_Item_083,MRO & Facility Services,Indirect,137.39,30
+MAT-5084,Precision Ma_Item_084,Precision Machining,Direct,209.28,45
+MAT-5085,Professional_Item_085,Professional Services,Indirect,2557.69,30
+MAT-5086,Professional_Item_086,Professional Services,Indirect,1374.71,14
+MAT-5087,Professional_Item_087,Professional Services,Indirect,3647.8,7
+MAT-5088,Raw Material_Item_088,Raw Materials - Metals,Direct,46.2,45
+MAT-5089,Electronic C_Item_089,Electronic Components,Direct,129.34,7
+MAT-5090,Professional_Item_090,Professional Services,Indirect,2294.69,14
+MAT-5091,Raw Material_Item_091,Raw Materials - Metals,Direct,189.85,14
+MAT-5092,Professional_Item_092,Professional Services,Indirect,1329.5,7
+MAT-5093,Precision Ma_Item_093,Precision Machining,Direct,304.13,21
+MAT-5094,Packaging &_Item_094,Packaging & Logistics,Direct,2.79,30
+MAT-5095,Precision Ma_Item_095,Precision Machining,Direct,312.62,14
+MAT-5096,Raw Material_Item_096,Raw Materials - Metals,Direct,37.06,7
+MAT-5097,Electronic C_Item_097,Electronic Components,Direct,168.39,21
+MAT-5098,IT Hardware_Item_098,IT Hardware & Software,Indirect,1298.07,21
+MAT-5099,MRO & Facili_Item_099,MRO & Facility Services,Indirect,179.91,21
+MAT-5100,Precision Ma_Item_100,Precision Machining,Direct,73.87,21
+MAT-5101,Electronic C_Item_101,Electronic Components,Direct,30.66,7
+MAT-5102,MRO & Facili_Item_102,MRO & Facility Services,Indirect,143.33,7
+MAT-5103,Packaging &_Item_103,Packaging & Logistics,Direct,4.02,14
+MAT-5104,Packaging &_Item_104,Packaging & Logistics,Direct,34.3,7
+MAT-5105,MRO & Facili_Item_105,MRO & Facility Services,Indirect,16.69,21
+MAT-5106,Packaging &_Item_106,Packaging & Logistics,Direct,28.4,14
+MAT-5107,Electronic C_Item_107,Electronic Components,Direct,84.98,21
+MAT-5108,Precision Ma_Item_108,Precision Machining,Direct,74.08,30
+MAT-5109,Electronic C_Item_109,Electronic Components,Direct,159.89,14
+MAT-5110,Electronic C_Item_110,Electronic Components,Direct,5.22,30
+MAT-5111,MRO & Facili_Item_111,MRO & Facility Services,Indirect,205.41,14
+MAT-5112,IT Hardware_Item_112,IT Hardware & Software,Indirect,1679.44,21
+MAT-5113,IT Hardware_Item_113,IT Hardware & Software,Indirect,2272.07,30
+MAT-5114,Precision Ma_Item_114,Precision Machining,Direct,569.66,21
+MAT-5115,MRO & Facili_Item_115,MRO & Facility Services,Indirect,322.37,21
+MAT-5116,IT Hardware_Item_116,IT Hardware & Software,Indirect,1427.28,7
+MAT-5117,Packaging &_Item_117,Packaging & Logistics,Direct,28.54,30
+MAT-5118,IT Hardware_Item_118,IT Hardware & Software,Indirect,1547.14,30
+MAT-5119,Packaging &_Item_119,Packaging & Logistics,Direct,23.08,14
+MAT-5120,Precision Ma_Item_120,Precision Machining,Direct,210.75,14
